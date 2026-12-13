@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "com.wrist.screwpuzzle",
+    "restype": "quick_app",
+    "name": "打个螺丝",
+    "description": "别笑 你也过不了第二关！\n《打个螺丝》是一款腕上拆板益智游戏。点选螺丝，把它移到露出的空孔；移走板上的最后一颗螺丝，板片就会脱落，露出下层孔位。从第一关的大脚板到最后一关的八音齿轮，30 关考验你如何用有限的空孔安排拆板顺序。走错一步可以撤销，已通关的关卡可以重玩。\n​",
+    "preview": [
+      "media/14861.png",
+      "media/14863.png",
+      "media/14862.png",
+      "media/14866.png",
+      "media/14865.png"
+    ],
+    "icon": "media/14859.png",
+    "cover": "media/14858.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmrw6": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmrw5xring": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb9": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb11nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10": {
+      "version": "1.2.0",
+      "file_name": "downloads/打个螺丝-胶囊屏款.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
